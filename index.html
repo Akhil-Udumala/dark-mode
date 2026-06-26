@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dark Mode Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <p class="eyebrow">Frontend Demo</p>
+        <h1>Dark Mode Implementation</h1>
+        <p class="description">
+          This small demo shows how a website can switch between light mode and
+          dark mode while remembering the user's choice.
+        </p>
+
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-live="polite">
+          Switch Theme
+        </button>
+
+        <div class="info-box">
+          <h2>What this demo includes</h2>
+          <ul>
+            <li>A light and dark color theme</li>
+            <li>A toggle button to switch themes</li>
+            <li>Theme persistence using localStorage</li>
+            <li>Fallback to system preference if no saved theme exists</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
